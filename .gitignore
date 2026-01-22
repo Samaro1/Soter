@@ -5,6 +5,8 @@ node_modules/
 
 # Testing
 coverage/
+.jest-cache/
+/.nyc_output
 
 # Production
 build/
@@ -33,3 +35,41 @@ expo-env.d.ts
 # IDE
 .vscode/
 .idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# dotenv environment variable files
+.env.development
+
+# temp directory
+.temp
+.tmp
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+.qodo
+
+# Stryker mutation testing
+stryker-tmp/
+.stryker-tmp/
+reports/mutation/
+
+# Keep reports directory but ignore contents
+reports/*
+!reports/.gitkeep
