@@ -3,6 +3,10 @@ node_modules/
 .pnp
 .pnp.js
 
+# Compiled output
+dist/
+build/
+
 # Testing
 coverage/
 .jest-cache/
